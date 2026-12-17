@@ -18,6 +18,149 @@
 
 <p>Well see rainbows have seven main colours </p>
 
+
+<h2>First, Let's Understand Light!</h2>
+
+<p>
+Before learning how a rainbow forms, we need to
+understand two important things: monochromatic light
+and prisms.
+</p>
+
+<h3>1. What is monochromatic light and prism .</h3>
+
+<p>
+Monochromatic light is light that has only one colour
+or one wavelength.
+
+For example, pure red light is monochromatic light.
+It cannot be split into different colours by a prism
+because it already has only one colour.
+A prism is a transparent object, usually made of glass,
+that has two triangular ends and rectangular sides.
+
+When white light passes through a prism, it bends
+and splits into seven different colours.
+
+This happens because different colours bend by
+different amounts.
+</p>
+
+<h3>2. What is white light and its dispersion.</h3>
+
+<p>
+White light may look like a single colour, but it is
+actually made up of many different colours mixed
+together.
+
+Sunlight is an example of white light.
+
+These colours include red, orange, yellow, green,
+blue, indigo and violet.
+The splitting of white light into its seven
+constituent colours when it passes through a prism
+is called dispersion of light.
+
+Red light bends the least, while violet light
+bends the most.
+</p>
+
+
+<h2>Now, How Does a Rainbow Form?</h2>
+
+<h3>Visual Understanding</h3>
+
+<img src="rainbow.png" width="400">
+
+<p>
+This picture shows how sunlight enters a water
+droplet, bends, splits into colours and reflects
+inside the droplet.
+</p>
+
+<p>
+A rainbow is formed through a process similar to
+the dispersion of white light by a prism.
+
+However, instead of a glass prism, tiny water droplets
+in the atmosphere act like little prisms.
+</p>
+
+<h3>Step 1: Sunlight enters the water droplet</h3>
+
+<p>
+When sunlight enters a raindrop, it bends because
+light travels at different speeds in air and water.
+This bending is called refraction.
+</p>
+
+<h3>Step 2: Dispersion takes place</h3>
+
+<p>
+White sunlight separates into its different colours
+because each colour bends by a different amount.
+Violet bends more than red.
+</p>
+
+<h3>Step 3: Internal Reflection</h3>
+
+<p>
+The separated light reaches the back surface of
+the water droplet and is reflected inside it.
+This is called internal reflection.
+</p>
+
+<h3>Step 4: Light leaves the droplets</h3>
+
+<p>
+As the light comes out of the water droplet it
+refracts again.
+
+The different colours emerge at different angles and
+when sunlight interacts with millions of water
+droplets we can see a bootiful rainbow.
+</p>
+
+
+<button onclick="changeColor()">Click to change the colourr of bg</button>
+
+
+<script>
+
+let x = 0;
+
+function changeColor() {
+
+    x = x + 1;
+
+    if (x == 1) {
+        document.body.style.backgroundColor = "red";
+    }
+    else if (x == 2) {
+        document.body.style.backgroundColor = "orange";
+    }
+    else if (x == 3) {
+        document.body.style.backgroundColor = "yellow";
+    }
+    else if (x == 4) {
+        document.body.style.backgroundColor = "green";
+    }
+    else if (x == 5) {
+        document.body.style.backgroundColor = "blue";
+    }
+    else if (x == 6) {
+        document.body.style.backgroundColor = "indigo";
+    }
+    else if (x == 7) {
+        document.body.style.backgroundColor = "violet";
+        x = 0;
+    }
+
+}
+
+</script>
+
+
 </body>
 
 <style>
